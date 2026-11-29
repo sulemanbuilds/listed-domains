@@ -4,9 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>xtore.pk — Premium .pk Domain for Sale | PKR 100,000</title>
-<meta name="description" content="xtore.pk is offered for PKR 100,000. Contact the owner to discuss final pricing for this brandable five-letter .pk domain.">
-<meta name="keywords" content="xtore.pk, buy .pk domain, premium domain for sale Pakistan, brandable ecommerce domain name, short domain name for sale, tech startup domain name, retail brand domain Pakistan, marketplace domain name, buy xtore.pk">
+<title>xtore.pk Domain for Sale in Pakistan | PKR 100,000</title>
+<meta name="description" content="Buy xtore.pk, a short, brandable .pk domain for ecommerce, retail or a marketplace in Pakistan. Asking price PKR 100,000; contact the owner to discuss final pricing.">
 <meta name="author" content="XeraBuilds">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#0b1512">
@@ -50,14 +49,14 @@
       "@id": "https://xtore.pk/#website",
       "url": "https://xtore.pk/",
       "name": "xtore.pk",
-      "description": "A premium, brandable five-letter .pk domain for sale directly from its owner."
+      "description": "A five-letter .pk domain for sale in Pakistan at an asking price of PKR 100,000."
     },
     {
       "@type": "WebPage",
       "@id": "https://xtore.pk/#webpage",
       "url": "https://xtore.pk/",
-      "name": "xtore.pk — Premium .pk Domain for Sale",
-      "description": "A five-letter .pk domain offered for PKR 100,000. Contact the owner to discuss final pricing.",
+      "name": "xtore.pk Domain for Sale in Pakistan",
+      "description": "Buy the five-letter xtore.pk domain for ecommerce, retail or a marketplace. Asking price PKR 100,000; final pricing is discussed directly with the owner.",
       "isPartOf": { "@id": "https://xtore.pk/#website" },
       "mainEntity": { "@id": "https://xtore.pk/#domain" }
     },
@@ -65,7 +64,7 @@
       "@type": "Product",
       "@id": "https://xtore.pk/#domain",
       "name": "xtore.pk domain name",
-      "description": "A brandable five-letter .pk domain offered directly by its owner. Asking price PKR 100,000; contact the owner to discuss final pricing.",
+      "description": "A short, brandable .pk domain for an ecommerce, retail or marketplace business in Pakistan. Asking price PKR 100,000; contact the owner to discuss final pricing.",
       "category": "Internet domain name",
       "image": "https://xtore.pk/og-image.png",
       "offers": {
@@ -262,14 +261,27 @@
 
   .domain-row{
     display:inline-flex;
-    align-items:baseline;
+    align-items:center;
     gap:12px;
     margin-top:14px;
   }
 
   .domain{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
     font-size:clamp(2.6rem, 7vw, 4.2rem);
     letter-spacing:-0.01em;
+  }
+  .domain-intent{
+    margin-top:5px;
+    color:var(--gold-deep);
+    font-family:'Inter', sans-serif;
+    font-size:0.72rem;
+    font-weight:600;
+    letter-spacing:0.12em;
+    line-height:1.4;
+    text-transform:uppercase;
   }
 
   .copy-btn{
@@ -283,6 +295,7 @@
     justify-content:center;
     cursor:pointer;
     flex:none;
+    align-self:center;
     transition:background .15s ease, border-color .15s ease;
   }
   .copy-btn:hover{ background:rgba(28,38,32,0.06); border-color:rgba(28,38,32,0.45); }
@@ -446,6 +459,54 @@
     max-width:50ch;
   }
 
+  /* ---------- buyer questions ---------- */
+  .faq{
+    position:relative;
+    z-index:1;
+    padding:100px 28px 110px;
+    background:var(--ink-2);
+    border-top:1px solid rgba(201,161,90,0.14);
+  }
+  .faq-grid{
+    display:grid;
+    grid-template-columns:0.85fr 1.15fr;
+    gap:64px;
+  }
+  .faq-list{ margin:0; }
+  .faq-item{
+    border-top:1px solid rgba(201,161,90,0.16);
+  }
+  .faq-item:last-child{ border-bottom:1px solid rgba(201,161,90,0.16); }
+  .faq-item summary{
+    position:relative;
+    padding:19px 34px 19px 0;
+    color:var(--parchment);
+    cursor:pointer;
+    font-weight:600;
+    list-style:none;
+  }
+  .faq-item summary::-webkit-details-marker{ display:none; }
+  .faq-item summary::after{
+    content:"+";
+    position:absolute;
+    right:4px;
+    color:var(--gold-bright);
+    font-size:1.15rem;
+    font-weight:400;
+  }
+  .faq-item[open] summary::after{ content:"−"; }
+  .faq-item summary:focus-visible{
+    outline:2px solid var(--gold-bright);
+    outline-offset:3px;
+  }
+  .faq-item p{
+    margin:0;
+    padding:0 30px 19px 0;
+    color:var(--muted);
+    font-size:0.95rem;
+    max-width:58ch;
+  }
+
   /* ---------- own it section ---------- */
   .own{
     position:relative;
@@ -514,6 +575,7 @@
 
   @media (max-width:760px){
     .why-grid{ grid-template-columns:1fr; gap:36px; }
+    .faq-grid{ grid-template-columns:1fr; gap:36px; }
     .certificate{ padding:64px 24px 40px; }
     header .bar{ padding:14px 20px; }
     .btn-ghost span.full{ display:none; }
@@ -548,18 +610,18 @@
       <div class="corner br"></div>
       <div class="seal" id="seal"><span>X</span></div>
 
-      <p class="kicker">A domain offered for sale, direct from its owner</p>
+      <p class="kicker">Premium .pk domain for sale in Pakistan</p>
 
       <div class="domain-row">
-        <h1 class="domain">xtore.pk</h1>
+        <h1 class="domain"><span>xtore.pk</span><span class="domain-intent">Domain for sale</span></h1>
         <button class="copy-btn" id="copy-domain" type="button" aria-label="Copy domain name">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="1.5"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg>
         </button>
       </div>
       <span class="toast" id="copy-toast" role="status" aria-live="polite"></span>
 
-      <p class="tagline">A five-letter .pk domain for your next store.</p>
-      <p class="subtext">Short, memorable and ready for an ecommerce brand, marketplace or retail business in Pakistan.</p>
+      <p class="tagline">A short, brandable address for an ecommerce or retail business.</p>
+      <p class="subtext">Five letters, a clear store cue and a Pakistan-focused .pk extension—suited to an online shop, marketplace or delivery brand.</p>
 
       <div class="price-panel">
         <p class="price-label">Asking price</p>
@@ -585,37 +647,68 @@
   <section class="why" id="why">
     <div class="wrap why-grid">
       <div class="why-head">
-        <h2>Why xtore.pk</h2>
-        <p>Everything about this name was already working before a single page was built for it.</p>
+        <h2>A brandable .pk domain for ecommerce</h2>
+        <p>xtore.pk pairs a compact five-letter name with a store association, giving a new retail brand a concise web address to build around.</p>
       </div>
       <div>
         <ol class="clauses">
           <li>
             <div>
-              <h3>Five letters, no friction</h3>
-              <p>It types itself, spells itself over a phone call, and sticks in memory the first time someone reads it.</p>
+              <h3>Short enough to use everywhere</h3>
+              <p>Five letters and no hyphens or digits keep the name compact on packaging, social profiles and marketing materials.</p>
             </div>
           </li>
           <li>
             <div>
-              <h3>.pk tells a customer they're home</h3>
-              <p>For a Pakistani business, a local extension signals trust before a visitor reads a single word of the site.</p>
+              <h3>A Pakistan-focused web address</h3>
+              <p>The .pk extension gives the name a clear local connection for a business serving customers in Pakistan.</p>
             </div>
           </li>
           <li>
             <div>
-              <h3>"Store" is already inside the name</h3>
-              <p>Retail, grocery, fashion, marketplaces, delivery — the fit is built in, not explained in a tagline.</p>
+              <h3>A recognizable store cue</h3>
+              <p>The spelling suggests “store,” making it a natural fit for ecommerce, retail, grocery, fashion or a marketplace brand.</p>
             </div>
           </li>
           <li>
             <div>
-              <h3>Nothing to mishear</h3>
-              <p>No hyphens, no digits, no awkward abbreviation — just a name that survives being said out loud once.</p>
+              <h3>Room to grow beyond one product</h3>
+              <p>Use it for a focused online shop today, with a name broad enough to support more categories as the business grows.</p>
             </div>
           </li>
         </ol>
-        <p class="scarcity">Names this short rarely return to the market once someone else claims them.</p>
+        <p class="scarcity">Asking price: PKR 100,000. Contact the owner to confirm current availability and discuss final pricing.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="buying-xtore">
+    <div class="wrap faq-grid">
+      <div class="why-head">
+        <h2>Buying xtore.pk</h2>
+        <p>Key details to review before you contact the owner about this premium .pk domain.</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>What is the asking price for xtore.pk?</summary>
+          <p>The asking price is PKR 100,000. Contact the owner directly to discuss final pricing.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How do I enquire about buying the domain?</summary>
+          <p>Message the owner on WhatsApp or call the number on this page. Confirm availability, the agreed price, payment arrangements and transfer steps before proceeding.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What kind of business could use xtore.pk?</summary>
+          <p>The name is suited to an online store, ecommerce brand, retail business, marketplace or delivery service targeting Pakistan. The buyer can shape the brand around their own products and audience.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What should I confirm before paying?</summary>
+          <p>Ask the owner to confirm current registration and renewal details, exactly what is included in the sale, the transfer process and the final agreed price.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Will buying xtore.pk guarantee a first-page Google ranking?</summary>
+          <p>No domain can guarantee search rankings. The name provides a brand address; a future website’s visibility depends on its usefulness, content, technical setup, reputation and the competition for each search.</p>
+        </details>
       </div>
     </div>
   </section>
