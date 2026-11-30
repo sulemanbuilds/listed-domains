@@ -62,6 +62,9 @@
       "offers": {
         "@type": "Offer",
         "url": "https://herbolush.pk/",
+        "price": "60000",
+        "priceCurrency": "PKR",
+        "description": "Asking price PKR 60,000, negotiable.",
         "availability": "https://schema.org/InStock",
         "itemCondition": "https://schema.org/NewCondition",
         "businessFunction": "https://schema.org/Sell",
@@ -274,6 +277,42 @@
     color:#4c5b50;
   }
 
+  .price-panel{
+    max-width:350px;
+    margin:24px auto 0;
+    padding:13px 20px 15px;
+    border:1px solid rgba(143,82,48,0.32);
+    background:rgba(255,255,255,0.2);
+  }
+  .price-label{
+    margin:0;
+    color:var(--accent-deep);
+    font-size:0.72rem;
+    font-weight:600;
+    letter-spacing:0.12em;
+    text-transform:uppercase;
+  }
+  .price-value{
+    margin:2px 0 0;
+    color:var(--card-text);
+    font-family:'Fraunces', Georgia, serif;
+    font-size:clamp(2rem, 6vw, 2.5rem);
+    font-weight:500;
+    line-height:1.15;
+  }
+  .price-value .currency{
+    font-family:'Inter', sans-serif;
+    font-size:0.82rem;
+    font-weight:600;
+    letter-spacing:0.06em;
+    vertical-align:0.2em;
+  }
+  .price-note{
+    margin:4px 0 0;
+    color:#4c5b50;
+    font-size:0.84rem;
+  }
+
   .sprig-rule{
     display:flex;
     align-items:center;
@@ -377,6 +416,53 @@
     max-width:50ch;
   }
 
+  /* ---------- buyer questions ---------- */
+  .faq{
+    position:relative;
+    z-index:1;
+    padding:100px 28px 110px;
+    border-top:1px solid rgba(201,123,84,0.14);
+  }
+  .faq-grid{
+    display:grid;
+    grid-template-columns:0.85fr 1.15fr;
+    gap:64px;
+  }
+  .faq-list{ margin:0; }
+  .faq-item{
+    border-top:1px solid rgba(201,123,84,0.16);
+  }
+  .faq-item:last-child{ border-bottom:1px solid rgba(201,123,84,0.16); }
+  .faq-item summary{
+    position:relative;
+    padding:19px 34px 19px 0;
+    color:var(--card);
+    cursor:pointer;
+    font-weight:600;
+    list-style:none;
+  }
+  .faq-item summary::-webkit-details-marker{ display:none; }
+  .faq-item summary::after{
+    content:"+";
+    position:absolute;
+    right:4px;
+    color:var(--accent-bright);
+    font-size:1.15rem;
+    font-weight:400;
+  }
+  .faq-item[open] summary::after{ content:"−"; }
+  .faq-item summary:focus-visible{
+    outline:2px solid var(--accent-bright);
+    outline-offset:3px;
+  }
+  .faq-item p{
+    margin:0;
+    padding:0 30px 19px 0;
+    color:var(--muted);
+    font-size:0.95rem;
+    max-width:58ch;
+  }
+
   /* ---------- own it section ---------- */
   .own{
     position:relative;
@@ -445,6 +531,7 @@
 
   @media (max-width:760px){
     .why-grid{ grid-template-columns:1fr; gap:36px; }
+    .faq-grid{ grid-template-columns:1fr; gap:36px; }
     .label-card{ padding:64px 24px 40px; }
     header .bar{ padding:14px 20px; }
     .btn-ghost span.full{ display:none; }
@@ -462,7 +549,7 @@
 <header>
   <div class="bar">
     <a href="#hero" class="wordmark">Herbo<span class="lush">Lush</span><span class="tld">.pk</span></a>
-    <a class="btn btn-ghost" id="wa-header" target="_blank" rel="noopener">
+    <a class="btn btn-ghost" id="wa-header" href="https://wa.me/923399392929?text=Hi%2C%20I%20am%20interested%20in%20HerboLush.pk.%20Could%20we%20discuss%20pricing%3F" aria-label="Discuss HerboLush.pk pricing with the owner on WhatsApp" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.33 4.95L2 22l5.29-1.39a9.87 9.87 0 0 0 4.75 1.21h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2Zm0 18.06h-.01a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-3.14.82.84-3.06-.2-.32a8.15 8.15 0 0 1-1.25-4.35c0-4.51 3.67-8.18 8.19-8.18 2.19 0 4.24.85 5.79 2.4a8.13 8.13 0 0 1 2.4 5.79c0 4.51-3.68 8.22-8.14 8.22Zm4.48-6.13c-.24-.12-1.45-.72-1.68-.8-.22-.08-.39-.12-.55.12-.16.24-.63.8-.78.97-.14.16-.29.18-.53.06-.24-.12-1.02-.38-1.94-1.2-.72-.64-1.2-1.44-1.35-1.68-.14-.24-.02-.37.11-.49.11-.11.24-.29.36-.43.12-.14.16-.24.24-.4.08-.16.04-.31-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.42-.55-.42-.14 0-.31-.02-.47-.02-.16 0-.43.06-.65.31-.22.24-.86.84-.86 2.04 0 1.2.88 2.36 1 2.53.12.16 1.74 2.66 4.22 3.73.59.25 1.05.4 1.41.51.59.19 1.13.16 1.55.1.47-.07 1.45-.59 1.65-1.16.2-.57.2-1.06.14-1.16-.06-.1-.22-.16-.46-.28Z"/></svg>
       <span class="full">WhatsApp</span>
     </a>
@@ -486,6 +573,12 @@
       <p class="tagline">A nine-letter .pk domain built for the next great herbal beauty brand.</p>
       <p class="subtext">Two words fused into one — herbal roots and a lush, indulgent feel — ready for skincare, wellness, and natural beauty labels launching in Pakistan.</p>
 
+      <div class="price-panel">
+        <p class="price-label">Asking price</p>
+        <p class="price-value"><span class="currency">PKR</span> 60,000</p>
+        <p class="price-note">Negotiable — contact the owner to discuss.</p>
+      </div>
+
       <div class="sprig-rule" aria-hidden="true">
         <span class="line"></span>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V9"/><path d="M12 14c0-3.5 2-6 6-7-1 4-2.5 6.5-6 7Z"/><path d="M12 11c0-3-1.8-5.2-5-6 .8 3.4 2.2 5.4 5 6Z"/></svg>
@@ -493,7 +586,7 @@
       </div>
 
       <div class="hero-ctas">
-        <a href="#" class="btn btn-primary" id="wa-hero" target="_blank" rel="noopener">
+        <a href="https://wa.me/923399392929?text=Hi%2C%20I%20am%20interested%20in%20HerboLush.pk.%20Could%20we%20discuss%20pricing%3F" class="btn btn-primary" id="wa-hero" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.33 4.95L2 22l5.29-1.39a9.87 9.87 0 0 0 4.75 1.21h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2Zm0 18.06h-.01a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-3.14.82.84-3.06-.2-.32a8.15 8.15 0 0 1-1.25-4.35c0-4.51 3.67-8.18 8.19-8.18 2.19 0 4.24.85 5.79 2.4a8.13 8.13 0 0 1 2.4 5.79c0 4.51-3.68 8.22-8.14 8.22Zm4.48-6.13c-.24-.12-1.45-.72-1.68-.8-.22-.08-.39-.12-.55.12-.16.24-.63.8-.78.97-.14.16-.29.18-.53.06-.24-.12-1.02-.38-1.94-1.2-.72-.64-1.2-1.44-1.35-1.68-.14-.24-.02-.37.11-.49.11-.11.24-.29.36-.43.12-.14.16-.24.24-.4.08-.16.04-.31-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.42-.55-.42-.14 0-.31-.02-.47-.02-.16 0-.43.06-.65.31-.22.24-.86.84-.86 2.04 0 1.2.88 2.36 1 2.53.12.16 1.74 2.66 4.22 3.73.59.25 1.05.4 1.41.51.59.19 1.13.16 1.55.1.47-.07 1.45-.59 1.65-1.16.2-.57.2-1.06.14-1.16-.06-.1-.22-.16-.46-.28Z"/></svg>
           Message on WhatsApp
         </a>
@@ -543,18 +636,49 @@
     </div>
   </section>
 
+  <section class="faq" id="buying-herbolush">
+    <div class="wrap faq-grid">
+      <div class="why-head">
+        <h2>Buying HerboLush.pk</h2>
+        <p>What to know before you contact the owner about this .pk domain.</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>What is the asking price for HerboLush.pk?</summary>
+          <p>The asking price is PKR 60,000, negotiable. Contact the owner to discuss the final price.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How do I enquire about buying the domain?</summary>
+          <p>Message the owner on WhatsApp or call the number on this page. You can confirm availability, price and transfer details directly.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What kind of business could use this domain?</summary>
+          <p>HerboLush.pk could suit a herbal skincare, natural beauty, organic haircare, wellness, ayurvedic products or herbal tea business serving customers in Pakistan.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What should I confirm before paying?</summary>
+          <p>Confirm the domain’s current registration and renewal details, the final agreed price, what is included in the sale and how the transfer will be completed. Payment can be arranged through Escrow.com for buyer safety.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Will buying this domain guarantee search rankings?</summary>
+          <p>No. Buying a domain does not guarantee search rankings. Rankings depend on the website built on it, including its content, usefulness, technical setup, reputation and competition.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
   <section class="own" id="own">
     <div class="wrap">
       <h2>Own HerboLush.pk</h2>
-      <p>Sold directly by the owner — no marketplace listings, no agents, no back-and-forth bidding. Just a message.</p>
+      <p>Sold directly by the owner — no marketplace listings, no agents, no back-and-forth bidding. Payment can be done via Escrow.com for buyer safety.</p>
       <div class="own-ctas">
-        <a href="#" class="btn btn-primary" id="wa-own" target="_blank" rel="noopener">
+        <a href="https://wa.me/923399392929?text=Hi%2C%20I%20am%20interested%20in%20HerboLush.pk.%20Could%20we%20discuss%20pricing%3F" class="btn btn-primary" id="wa-own" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.33 4.95L2 22l5.29-1.39a9.87 9.87 0 0 0 4.75 1.21h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2Zm0 18.06h-.01a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-3.14.82.84-3.06-.2-.32a8.15 8.15 0 0 1-1.25-4.35c0-4.51 3.67-8.18 8.19-8.18 2.19 0 4.24.85 5.79 2.4a8.13 8.13 0 0 1 2.4 5.79c0 4.51-3.68 8.22-8.14 8.22Zm4.48-6.13c-.24-.12-1.45-.72-1.68-.8-.22-.08-.39-.12-.55.12-.16.24-.63.8-.78.97-.14.16-.29.18-.53.06-.24-.12-1.02-.38-1.94-1.2-.72-.64-1.2-1.44-1.35-1.68-.14-.24-.02-.37.11-.49.11-.11.24-.29.36-.43.12-.14.16-.24.24-.4.08-.16.04-.31-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.42-.55-.42-.14 0-.31-.02-.47-.02-.16 0-.43.06-.65.31-.22.24-.86.84-.86 2.04 0 1.2.88 2.36 1 2.53.12.16 1.74 2.66 4.22 3.73.59.25 1.05.4 1.41.51.59.19 1.13.16 1.55.1.47-.07 1.45-.59 1.65-1.16.2-.57.2-1.06.14-1.16-.06-.1-.22-.16-.46-.28Z"/></svg>
           Message on WhatsApp
         </a>
         <p class="phone-line">or call <a href="tel:+923399392929">+92-339-939-2929</a></p>
       </div>
-      <p class="note">Serious inquiries welcome any time.</p>
+      <p class="note">Asking price: PKR 60,000, negotiable. Serious inquiries welcome any time.</p>
     </div>
   </section>
 
@@ -562,6 +686,7 @@
 
 <footer>
   <p>HerboLush.pk — offered for sale by its owner. © 2026</p>
+  <p>Also selling <a href="https://xtore.pk/" target="_blank" rel="noopener">xtore.pk</a> — a brandable ecommerce domain.</p>
   <p class="credit">Built by <a href="https://xerabuilds.com" target="_blank" rel="noopener">XeraBuilds</a></p>
 </footer>
 
@@ -570,7 +695,7 @@
   // WhatsApp prefilled message wiring
   (function(){
     var phone = "923399392929";
-    var message = "Hi, I am interested in buying the HerboLush.pk domain. Could you share more details?";
+    var message = "Hi, I am interested in HerboLush.pk. Could we discuss pricing?";
     var url = "https://wa.me/" + phone + "?text=" + encodeURIComponent(message);
     ["wa-hero", "wa-own", "wa-header"].forEach(function(id){
       var el = document.getElementById(id);
